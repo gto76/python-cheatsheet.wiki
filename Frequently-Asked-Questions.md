@@ -10,7 +10,7 @@
 </details><br>
 
 <details open><summary><strong>What does the '&lt;type&gt;' signify?</strong></summary><br>
-&nbsp;&nbsp;&nbsp;&nbsp;It is a placeholder for an object. It needs to be replaced by an expression, literal or a variable that returns/is of that type.
+&nbsp;&nbsp;&nbsp;&nbsp;It is a placeholder for an object. It needs to be replaced by an expression, literal or a variable that returns/is of that type. However, if it is located on the left side of an assignment (<code>=</code>) then it signifies what type of object is produced/returned by the expression on the right side of the assignment.
 </details><br>
 
 <details open><summary><strong>Why the '&lt;type&gt;' semantics?</strong></summary><br>
